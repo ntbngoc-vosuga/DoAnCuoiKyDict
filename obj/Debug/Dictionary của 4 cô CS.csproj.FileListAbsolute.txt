@@ -1,0 +1,5 @@
+C:\Users\Admin\Desktop\-t-i-cu-i-k-CTDL-GT\obj\Debug\Dictionary của 4 cô CS.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\-t-i-cu-i-k-CTDL-GT\obj\Debug\đề_tài.Form1.resources
+C:\Users\Admin\Desktop\-t-i-cu-i-k-CTDL-GT\obj\Debug\Dictionary_của_4_cô_CS.Properties.Resources.resources
+C:\Users\Admin\Desktop\-t-i-cu-i-k-CTDL-GT\obj\Debug\Dictionary của 4 cô CS.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\-t-i-cu-i-k-CTDL-GT\obj\Debug\Dictionary của 4 cô CS.csproj.CoreCompileInputs.cache
